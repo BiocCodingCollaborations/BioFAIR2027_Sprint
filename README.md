@@ -6,12 +6,22 @@
 
 Fill the **Expression of Interest form** (<https://forms.cloud.microsoft/e/PxnAutr3JG>) as soon as possible, to help us plan the event and ensure the best experience for both in-person and remote participants.
 
+## Registration
+
+**We expect to open registration in early December 2026.**
+
 ## Event details
 
 * **When:** 4 February 2027
 * **Where:** Oxford, UK
 * **Format:** Hybrid (Microsoft Teams)
 * **Venue:** Jesus College
+
+Cost:
+
+* Registration will be **FREE** (refreshments and lunch will be provided).
+* In person participants are expected to cover their own transportation.
+* A limited number of travel bursaries will be available.
 
 ## Overview
 
