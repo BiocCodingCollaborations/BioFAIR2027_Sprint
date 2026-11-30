@@ -21,7 +21,7 @@ Cost:
 
 * Registration will be **FREE** (refreshments and lunch will be provided).
 * In person participants are expected to cover their own transportation.
-* A limited number of travel bursaries will be available.
+* A limited number of travel bursaries will be available, prioritising participants who could not otherwise attend in person.
 
 ## Overview
 
