@@ -2,13 +2,20 @@
 
 **Hybrid sprint bringing together contributors from Bioconductor, Galaxy, Nextflow, nf-core, WDL and related workflow communities.**
 
-## Expressions of interest are OPEN !
+## Registration is OPEN !
 
+Fill the **registration form** (<https://forms.cloud.microsoft/e/d79JxxEDst>) as soon as possible, to help us plan the event and ensure the best experience for both in-person and remote participants.
+
+<!-- **We expect to open registration in early December 2026.** -->
+
+## Expressions of interest are closed
+
+Our thanks to those who filled the **Expression of Interest form**.
+We will reach out to you shortly to notify you that registration is now open.
+
+<!--
 Fill the **Expression of Interest form** (<https://forms.cloud.microsoft/e/PxnAutr3JG>) as soon as possible, to help us plan the event and ensure the best experience for both in-person and remote participants.
-
-## Registration
-
-**We expect to open registration in early December 2026.**
+-->
 
 ## Event details
 
