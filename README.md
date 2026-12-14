@@ -85,9 +85,32 @@ Join the [Bioconductor Zulip chat](chat.bioconductor.org) and the channel [#biof
 
 We welcome participation from contributors and community members across Bioconductor, Galaxy, Nextflow, nf-core, WDL and related workflow ecosystems.
 
-## Programme
+## Programme (draft)
 
-An agenda for the day will be added here closer to the event.
+The following draft agenda is subject to change.
+Breakout activities will be designed based on interests and suggestions submitted by participants through the registration form.
+They will run in parallel, with two or three rooms available at a time.
+
+| Time | Activity |
+| --- | --- |
+| 09:00–09:30 | Arrival, registration and refreshments |
+| 09:30–10:00 | Welcome, introductions and sprint goals |
+| 10:00–10:30 | BiocJobs introduction and exemplar single-cell workflow demonstration |
+| 10:30–10:45 | Break |
+| 10:45–12:30 | Breakout sessions: Possible rooms are listed below. |
+| 12:30–13:30 | Lunch |
+| 13:30–14:00 | Introduce afternoon activities and goals |
+| 14:00–14:45 | Breakout sessions: Possible rooms are listed below. |
+| 14:45–15:00 | Break |
+| 15:00–16:00 | Breakout reports and group discussion |
+| 16:00–16:40 | Group presentations (progress, challenges) |
+| 16:30–17:00 | Reflections, next steps and close |
+
+Possible breakout rooms:
+
+- Hands-on Bioconductor tool wrapping (metabolomics)
+- Hands-on Bioconductor tool wrapping (microbiome)
+- Dissemination workflow into target workflow managers (testing, automation).
 
 ## Remote Participation
 
