@@ -106,11 +106,31 @@ They will run in parallel, with two or three rooms available at a time.
 | 16:00–16:40 | Group presentations (progress, challenges) |
 | *16:30–17:00* | *Reflections, next steps and close* |
 
-Possible breakout rooms:
+### Possible breakout rooms
 
-- Hands-on Bioconductor tool wrapping (metabolomics)
-- Hands-on Bioconductor tool wrapping (microbiome)
-- Dissemination workflow into target workflow managers (testing, automation).
+**Writing your first Bioconductor tool wrappers**
+
+Write - or plan - your first Bioconductor tool wrapper with support from an experienced developer, while identifying documentation gaps and development challenges.
+Domains of interest expressed by participants registered so far include:
+
+- Metabolomics
+- Microbiome
+
+**Testing BiocJobs wrappers in workflows**
+
+Explore how to integrate BiocJobs wrappers into end-to-end workflows, test them in practice, and identify friction points.
+
+*Note: So far, combined BiocJobs wrappers have only been tested in a Nextflow workflow. BiocJobs tool wrappers are not yet available on a public Galaxy instance.*
+
+**Sharing and maintaining BiocJobs wrappers across workflow communities**
+
+Explore strategies for testing, version tracking, and automating contributions where appropriate while respecting each community’s contribution and review process.
+
+**Comparing generated and hand-written wrappers**
+
+*Prior experience writing tool wrappers is desirable for this activity.*
+
+Review BiocJobs-generated wrappers alongside manually written wrappers to identify opportunities to improve the templates and generation process.
 
 ## Remote Participation
 
