@@ -110,7 +110,13 @@ They will run in parallel, with two or three rooms available at a time.
 
 **Writing your first Bioconductor tool wrappers**
 
-Write - or plan - your first Bioconductor tool wrapper with support from an experienced developer, while identifying documentation gaps and development challenges.
+*Discuss, plan, and start writing your first Bioconductor tool wrapper!*
+
+As a team of one or paired with other participants in your scientific domain,
+identify Bioconductor functionality worth wrapping,
+and plan your first tool wrapper with support from an experienced developer.
+You will help us identify documentation gaps and development challenges!
+
 Domains of interest expressed by participants registered so far include:
 
 - Metabolomics
