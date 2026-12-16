@@ -108,35 +108,42 @@ They will run in parallel, with two or three rooms available at a time.
 
 ### Possible breakout rooms
 
-**Writing your first Bioconductor tool wrappers**
+**Discussing and planning Bioconductor tool wrappers**
 
-*Discuss, plan, and start writing your first Bioconductor tool wrapper!*
+Working alongside participants with shared scientific interests, discuss use cases, identify Bioconductor functionality worth wrapping, and explore how these tools could fit into interoperable workflows (including input and output file formats).
+Identify common requirements and domain-specific challenges, and establish a plan for collaborative development beyond the sprint.
+The emphasis will be on discussion and planning during the sprint, with hands-on coding expected to take place after the event.
 
-As a team of one or paired with other participants in your scientific domain,
-identify Bioconductor functionality worth wrapping,
-and plan your first tool wrapper with support from an experienced developer.
-You will help us identify documentation gaps and development challenges!
-
-Domains of interest expressed by participants registered so far include:
+Potential scientific domains include:
 
 - Metabolomics
 - Microbiome
+- Cancer genomics and liquid biopsy
 
-**Testing BiocJobs wrappers in workflows**
+**Writing your first Bioconductor tool wrapper**
 
-Explore how to integrate BiocJobs wrappers into end-to-end workflows, test them in practice, and identify friction points.
+Get hands-on experience developing BiocJobs wrappers with support from experienced contributors.
+Work alongside participants from different scientific domains, sharing experiences and addressing common technical and onboarding challenges.
+Help identify opportunities to improve the development process and supporting documentation.
 
-*Note: So far, combined BiocJobs wrappers have only been tested in a Nextflow workflow. BiocJobs tool wrappers are not yet available on a public Galaxy instance.*
+*Unlike the discussion and planning session, this activity will focus on hands-on coding.*
+*Given the limited time available, participants are expected to have prior experience writing R code, working with Git and GitHub, and using GitHub Actions.*
 
 **Sharing and maintaining BiocJobs wrappers across workflow communities**
 
-Explore strategies for testing, version tracking, and automating contributions where appropriate while respecting each community’s contribution and review process.
+Explore strategies for distributing, testing, versioning and maintaining BiocJobs-generated wrappers across workflow ecosystems.
+Discuss opportunities for automation while respecting each community’s contribution and review processes.
 
 **Comparing generated and hand-written wrappers**
 
+Review BiocJobs-generated wrappers alongside manually written wrappers to identify differences, limitations, and opportunities to improve the templates and generation process.
+
 *Prior experience writing tool wrappers is desirable for this activity.*
 
-Review BiocJobs-generated wrappers alongside manually written wrappers to identify opportunities to improve the templates and generation process.
+**Testing BiocJobs wrappers in workflows**
+
+Explore how to integrate BiocJobs-generated wrappers into end-to-end workflows across different platforms.
+Test their functionality and interoperability, identify practical challenges, and discuss requirements for connecting individual tools into complete analysis workflows.
 
 ## Remote Participation
 
